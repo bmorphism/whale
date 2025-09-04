@@ -1,0 +1,12 @@
+librosa
+numpy
+scipy
+matplotlib
+scikit-learn
+scikit-maad
+torch
+diffusers
+transformers
+opencv-python
+pandas
+tqdm

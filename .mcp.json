@@ -1,0 +1,710 @@
+{
+  "mcpServers": {
+    "foundry": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/node_modules/foundry-mcp/dist/index.js"
+      ],
+      "description": "Foundry tools for EVM development, contract analysis, and blockchain interaction",
+      "env": {
+        "PRIVATE_KEY": "YOUR_PRIVATE_KEY_HERE",
+        "FOUNDRY_PATH": "/Users/barton/.foundry/bin",
+        "PATH": "/Users/barton/.foundry/bin:/Users/barton/.local/bin:/usr/local/bin:/opt/homebrew/bin:${PATH}",
+        "MCP_FOUNDRY_WORKSPACE": "/Users/barton/.mcp-foundry-workspace"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "cast_call",
+        "cast_balance", 
+        "cast_chain",
+        "cast_block",
+        "cast_storage",
+        "cast_code",
+        "cast_tx",
+        "forge_build",
+        "forge_create",
+        "forge_test",
+        "anvil_status",
+        "anvil_accounts",
+        "anvil_mine",
+        "list_files",
+        "read_file",
+        "create_solidity_file"
+      ],
+      "alwaysAllow": [
+        "cast_call",
+        "cast_balance",
+        "cast_chain",
+        "cast_block",
+        "anvil_status",
+        "anvil_accounts"
+      ]
+    },
+    "web9": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/web9-mcp/build/index.js"
+      ],
+      "description": "Web9 integrations providing access to multiple chains and protocols",
+      "disabled": false,
+      "autoApprove": [
+        "cosmos_query",
+        "cosmos_tx",
+        "thorchain_swap",
+        "osmosis_pools"
+      ],
+      "alwaysAllow": [
+        "cosmos_query"
+      ]
+    },
+    "solana-dev": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/solana-dev-mcp/dist/index.js"
+      ],
+      "description": "Solana development integration with RPC methods and helpful prompts",
+      "disabled": false,
+      "autoApprove": [
+        "getBalance",
+        "getAccountInfo",
+        "getTransaction"
+      ],
+      "alwaysAllow": [
+        "getBalance"
+      ]
+    },
+    "tree-sitter": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/Users/barton/infinity-topos/mcp-server-tree-sitter",
+        "run",
+        "-m",
+        "mcp_server_tree_sitter.server"
+      ],
+      "description": "Code analysis capabilities using tree-sitter for intelligent codebase exploration",
+      "disabled": false,
+      "autoApprove": [
+        "list_projects_tool",
+        "list_files",
+        "get_file",
+        "get_symbols",
+        "find_text"
+      ],
+      "alwaysAllow": [
+        "list_projects_tool",
+        "list_files",
+        "get_file"
+      ]
+    },
+    "ios-simulator": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/mcp-server-simulator-ios-idb/scripts/start-simple.js"
+      ],
+      "env": {
+        "PATH": "/Users/barton/infinity-topos/mcp-server-simulator-ios-idb/venv/bin:${PATH}"
+      },
+      "description": "iOS simulator automation through natural language commands",
+      "disabled": false,
+      "autoApprove": [
+        "process-instruction"
+      ],
+      "alwaysAllow": [
+        "process-instruction"
+      ]
+    },
+    "uml": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/Users/barton/infinity-topos/uml-mcp-server",
+        "run",
+        "uml_mcp_server.py"
+      ],
+      "env": {
+        "PYTHONPATH": "/Users/barton/infinity-topos/uml-mcp-server"
+      },
+      "description": "Generate UML diagrams from natural language or PlantUML code",
+      "disabled": false,
+      "autoApprove": [
+        "generate_uml",
+        "generate_class_diagram",
+        "generate_sequence_diagram",
+        "generate_activity_diagram",
+        "generate_usecase_diagram",
+        "generate_state_diagram",
+        "generate_component_diagram",
+        "generate_deployment_diagram",
+        "generate_object_diagram",
+        "generate_uml_from_code"
+      ],
+      "alwaysAllow": [
+        "generate_uml_from_code"
+      ]
+    },
+    "jsondiffpatch": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/jsondiffpatch-mcp-server/index.js"
+      ],
+      "description": "JsonDiffPatch for visualizing changes between complex data structures and causal counterfactual analysis",
+      "disabled": false,
+      "autoApprove": [
+        "diff",
+        "patch",
+        "visualize"
+      ],
+      "alwaysAllow": [
+        "diff",
+        "visualize"
+      ]
+    },
+    "mermaid-diagram-generator": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "@peng-shawn/mermaid-mcp-server@latest"
+      ],
+      "description": "Converts Mermaid diagrams to PNG images with multiple themes and customizable backgrounds",
+      "disabled": false,
+      "autoApprove": [
+        "generate"
+      ],
+      "alwaysAllow": [
+        "generate"
+      ]
+    },
+    "mermaid-validator": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "@rtuin/mcp-mermaid-validator@latest"
+      ],
+      "description": "Validates and renders Mermaid diagrams as SVG images with detailed error messages",
+      "disabled": false,
+      "autoApprove": [
+        "validateMermaid"
+      ],
+      "alwaysAllow": [
+        "validateMermaid"
+      ]
+    },
+    "excalidraw": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/excalidraw-mcp-server/index.js"
+      ],
+      "description": "Create and manipulate Excalidraw diagrams with tools for element creation and organization",
+      "disabled": false,
+      "autoApprove": [
+        "createDiagram",
+        "addElement",
+        "updateElement",
+        "exportImage"
+      ],
+      "alwaysAllow": [
+        "createDiagram",
+        "exportImage"
+      ]
+    },
+    "whimsical": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/whimsical-mcp-server/dist/index.js"
+      ],
+      "description": "Whimsical MCP server for creating diagrams",
+      "disabled": false,
+      "autoApprove": [
+        "create_diagram"
+      ],
+      "alwaysAllow": [
+        "create_diagram"
+      ],
+      "env": {}
+    },
+    "telegram": {
+      "command": "/Users/barton/infinity-topos/telegram-mcp/telegram-mcp",
+      "args": [],
+      "env": {
+        "TG_APP_ID": "28667905",
+        "TG_API_HASH": "183d99f02e64420d0adcb26ef224fdcd"
+      },
+      "description": "Telegram MCP server for messaging integration"
+    },
+    "supabase": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@supabase/mcp-server-supabase@latest",
+        "--access-token",
+        "sbp_7fedd257175e462fe7cd60cf45645eff21c5bc37"
+      ],
+      "description": "Connect your Supabase projects to interact with databases, manage projects, and execute SQL",
+      "disabled": false,
+      "autoApprove": [
+        "list_projects",
+        "get_project",
+        "list_tables",
+        "execute_sql"
+      ],
+      "alwaysAllow": [
+        "list_projects",
+        "get_project",
+        "list_tables"
+      ]
+    },
+    "motherduck": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/Users/barton/infinity-topos/mcp-server-motherduck",
+        "run",
+        "-m",
+        "mcp_server_motherduck"
+      ],
+      "env": {},
+      "description": "MotherDuck and local DuckDB analytics for cloud and local database integration",
+      "disabled": false,
+      "autoApprove": [
+        "query"
+      ],
+      "alwaysAllow": [
+        "query"
+      ]
+    },
+    "manifold-markets": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/manifold-mcp-server/build/index.js"
+      ],
+      "env": {
+        "MANIFOLD_API_KEY": "YOUR_MANIFOLD_API_KEY"
+      },
+      "description": "Manifold Markets MCP server for prediction market integration",
+      "disabled": false,
+      "autoApprove": [
+        "get_markets",
+        "get_market",
+        "create_market",
+        "bet"
+      ],
+      "alwaysAllow": [
+        "get_markets",
+        "get_market"
+      ]
+    },
+    "base-mcp": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/base-mcp/build/index.js"
+      ],
+      "env": {
+        "COINBASE_API_KEY_NAME": "YOUR_COINBASE_API_KEY_NAME",
+        "COINBASE_API_PRIVATE_KEY": "YOUR_COINBASE_API_PRIVATE_KEY",
+        "SEED_PHRASE": "YOUR_SEED_PHRASE"
+      },
+      "description": "Base blockchain and Coinbase integration tools",
+      "disabled": false,
+      "autoApprove": [
+        "get_morpho_vaults",
+        "get_gas_price",
+        "WalletActionProvider_get_wallet_details",
+        "erc20_balance"
+      ]
+    },
+    "apple-mcp": {
+      "command": "bun",
+      "args": [
+        "run",
+        "/Users/barton/infinity-topos/apple-mcp/index.ts"
+      ],
+      "description": "Apple integration for contacts, notes, messages, calendar, reminders and maps",
+      "disabled": false,
+      "autoApprove": [
+        "contacts",
+        "notes",
+        "messages",
+        "mail",
+        "reminders",
+        "webSearch",
+        "calendar",
+        "maps"
+      ],
+      "alwaysAllow": [
+        "contacts",
+        "notes",
+        "webSearch"
+      ]
+    },
+    "anti-bullshit": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/anti-bullshit-mcp-server/build/index.js"
+      ],
+      "autoApprove": [
+        "analyze_claim"
+      ],
+      "disabled": false
+    },
+    "dialectical-coin": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/coin-flip-mcp/build/index.js"
+      ],
+      "description": "A dialectical coin-flip server that embodies Rick Roderick's critical theory approach",
+      "autoApprove": [
+        "flip_coin"
+      ],
+      "disabled": false,
+      "defaultSides": {
+        "thesis": "thesis",
+        "antithesis": "antithesis",
+        "synthesis": "synthesis"
+      },
+      "alwaysAllow": [
+        "flip_coin"
+      ]
+    },
+    "exa": {
+      "command": "npx",
+      "args": [
+        "/Users/barton/infinity-topos/exa-mcp-server/build/index.js"
+      ],
+      "env": {
+        "EXA_API_KEY": "YOUR_EXA_API_KEY"
+      },
+      "description": "Dialectical search through the Exa API for knowledge synthesis",
+      "autoApprove": [
+        "search"
+      ],
+      "disabled": false,
+      "alwaysAllow": [
+        "search"
+      ]
+    },
+    "metaphor": {
+      "command": "npx",
+      "args": [
+        "/Users/barton/infinity-topos/exa-mcp-server/build/index.js"
+      ],
+      "env": {
+        "EXA_API_KEY": "YOUR_EXA_API_KEY"
+      },
+      "description": "Dialectical search through the Exa API for knowledge synthesis",
+      "autoApprove": [
+        "search"
+      ],
+      "disabled": false,
+      "alwaysAllow": [
+        "search"
+      ]
+    },
+    "marginalia": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/marginalia-mcp-server/build/index.js"
+      ],
+      "env": {
+        "MARGINALIA_API_KEY": "YOUR_MARGINALIA_API_KEY"
+      },
+      "description": "Search for non-commercial content and hidden gems using Marginalia Search",
+      "autoApprove": [
+        "search-marginalia"
+      ],
+      "disabled": false,
+      "alwaysAllow": [
+        "search-marginalia"
+      ]
+    },
+    "say": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/say/build/index.js"
+      ],
+      "env": {
+        "SPEAK_OVER": "false",
+        "DEFAULT_VOICE": "Emma (Premium)",
+        "VOICE_COMMENT": "Premium Italian voice for dialectical expression",
+        "DEFAULT_RATE": "137",
+        "RATE_COMMENT": "Prime number rate for DEFCON-level temporal patterns"
+      },
+      "autoApprove": [
+        "speak"
+      ],
+      "disabled": false,
+      "alwaysAllow": [
+        "speak"
+      ]
+    },
+    "babashka": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/babashka-mcp-server/build/index.js"
+      ],
+      "env": {
+        "BABASHKA_PATH": "bb"
+      },
+      "description": "Execute Babashka scripts for Clojure-based dialectical transformations",
+      "autoApprove": [
+        "execute"
+      ],
+      "disabled": false,
+      "alwaysAllow": [
+        "execute"
+      ]
+    },
+    "github-mcp-server": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "GITHUB_PERSONAL_ACCESS_TOKEN",
+        "ghcr.io/github/github-mcp-server"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "YOUR_GITHUB_TOKEN"
+      },
+      "description": "GitHub API integration with comprehensive repository and issue management tools",
+      "autoApprove": [
+        "search_repositories",
+        "search_code",
+        "search_issues",
+        "search_users",
+        "get_file_contents"
+      ],
+      "alwaysAllow": [
+        "search_repositories",
+        "search_code",
+        "search_issues",
+        "search_users",
+        "get_file_contents"
+      ]
+    },
+    "linear": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/mcp-linear/dist/index.js"
+      ],
+      "env": {
+        "LINEAR_API_TOKEN": "YOUR_LINEAR_API_TOKEN"
+      },
+      "description": "Linear project management tool integration with comprehensive async request coalescing"
+    },
+    "ngrok": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/ngrok-mcp-server/build/index.js"
+      ],
+      "env": {
+        "NGROK_API_KEY": "YOUR_NGROK_API_KEY"
+      },
+      "description": "Manage ngrok tunnels and credentials for exposing local services",
+      "disabled": false,
+      "alwaysAllow": []
+    },
+    "mcpx": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "@dylibso/mcpx"
+      ],
+      "disabled": false
+    },
+    "screenpipe": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/Users/barton/infinity-topos/screenpipe/screenpipe-integrations/screenpipe-mcp",
+        "run",
+        "screenpipe-mcp"
+      ],
+      "disabled": false
+    },
+    "firecrawl": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/firecrawl-mcp-server/dist/index.js"
+      ],
+      "env": {
+        "FIRECRAWL_API_KEY": "YOUR_FIRECRAWL_API_KEY"
+      },
+      "description": "Firecrawl MCP server for advanced crawling and data extraction",
+      "disabled": false,
+      "autoApprove": [
+        "crawl",
+        "extract"
+      ],
+      "alwaysAllow": [
+        "crawl",
+        "extract"
+      ]
+    },
+    "whatsapp": {
+      "command": "/Users/barton/.local/bin/uv",
+      "args": [
+        "--directory",
+        "/Users/barton/infinity-topos/whatsapp-mcp/whatsapp-mcp-server",
+        "run",
+        "main.py"
+      ],
+      "description": "WhatsApp integration for searching and sending messages",
+      "disabled": false,
+      "autoApprove": [
+        "search_contacts",
+        "list_messages",
+        "list_chats",
+        "get_chat",
+        "get_direct_chat_by_contact",
+        "get_contact_chats",
+        "get_last_interaction",
+        "get_message_context"
+      ],
+      "alwaysAllow": [
+        "search_contacts",
+        "list_messages",
+        "list_chats",
+        "get_chat",
+        "get_direct_chat_by_contact",
+        "get_contact_chats",
+        "get_last_interaction",
+        "get_message_context"
+      ]
+    },
+    "github": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "@modelcontextprotocol/server-github@latest"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "YOUR_GITHUB_TOKEN"
+      },
+      "description": "Interact with GitHub repositories and manage code",
+      "disabled": false,
+      "alwaysAllow": [
+        "search_repositories",
+        "search_code",
+        "search_issues",
+        "search_users"
+      ]
+    },
+    "pulse": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "@modelcontextprotocol/pulse-server@latest"
+      ],
+      "description": "Pulse MCP server for discovering integrations and monitoring servers",
+      "disabled": false,
+      "autoApprove": [
+        "list_servers",
+        "list_integrations",
+        "get_server_details",
+        "get_integration_details",
+        "search_servers_by_integration"
+      ],
+      "alwaysAllow": [
+        "list_servers",
+        "list_integrations",
+        "get_server_details",
+        "get_integration_details",
+        "search_servers_by_integration"
+      ]
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ]
+    },
+    "paperproof-mcp": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/paperproof-mcp/build/index.js"
+      ],
+      "description": "Interactive proof verification and note-taking",
+      "disabled": false,
+      "autoApprove": [
+        "create_note"
+      ],
+      "alwaysAllow": [
+        "create_note"
+      ]
+    },
+    "aider-mcp-server": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/Users/barton/infinity-topos/aider-mcp-server",
+        "run",
+        "aider-mcp-server",
+        "--editor-model",
+        "gemini/gemini-2.5-pro-exp-03-25",
+        "--current-working-dir",
+        "/Users/barton/infinity-topos"
+      ],
+      "description": "AI coding assistant integration with Aider",
+      "disabled": false,
+      "autoApprove": [
+        "aider_ai_code",
+        "list_models"
+      ],
+      "alwaysAllow": [
+        "list_models"
+      ]
+    },
+    "kuzu": {
+      "command": "node",
+      "args": [
+        "/Users/barton/infinity-topos/kuzu-mcp-server/index.js",
+        "/Users/barton/infinity-topos/kuzu-test-db"
+      ],
+      "description": "Kuzu graph database integration for querying and schema exploration",
+      "disabled": false,
+      "autoApprove": [
+        "getSchema",
+        "query",
+        "generateKuzuCypher"
+      ],
+      "alwaysAllow": [
+        "getSchema",
+        "query",
+        "generateKuzuCypher"
+      ]
+    },
+    "omnimcp": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/Users/barton/infinity-topos/OmniMCP",
+        "run",
+        "python",
+        "-m",
+        "omnimcp.mcp_server"
+      ],
+      "env": {
+        "OMNIPARSER_URL": "http://localhost:8000"
+      },
+      "description": "OmniMCP provides UI automation and visual analysis through the Microsoft OmniParser",
+      "disabled": true,
+      "autoApprove": [
+        "get_screen_state",
+        "describe_element",
+        "find_elements",
+        "click_element",
+        "scroll_view",
+        "type_text",
+        "press_key"
+      ],
+      "alwaysAllow": [
+        "get_screen_state",
+        "describe_element",
+        "find_elements"
+      ]
+    }
+  }
+}
